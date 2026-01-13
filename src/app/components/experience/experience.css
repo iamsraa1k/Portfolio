@@ -1,0 +1,68 @@
+/* Experience Cards */
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 3rem;
+}
+
+.experience-card {
+    background: transparent;
+    padding: 0;
+    border: none;
+    border-left: 1px solid var(--border-color);
+    padding-left: 2rem;
+    transition: border-color var(--transition-fast);
+    position: relative;
+}
+
+.experience-card:hover {
+    border-left-color: var(--text-primary);
+}
+
+.experience-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -5px;
+    /* Half of dot size (10px) to center on line */
+    width: 9px;
+    height: 9px;
+    background: var(--bg-primary);
+    border: 1px solid var(--text-primary);
+    border-radius: 50%;
+    transition: background var(--transition-fast);
+}
+
+.experience-card:hover::before {
+    background: var(--text-primary);
+}
+
+.experience-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.role-highlight {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+    font-style: normal;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 500;
+}
+
+.achievements {
+    list-style-type: none;
+    /* Clean look */
+    padding-left: 0;
+}
+
+.achievements li {
+    margin-bottom: 0.8rem;
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.6;
+}

@@ -1,0 +1,63 @@
+/* Reuse Experience and Skills styles */
+.experience-grid {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.experience-card {
+    background: var(--bg-secondary);
+    padding: 2.5rem;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 800px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+[data-theme="dark"] .experience-card {
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.experience-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.experience-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: var(--accent-color);
+}
+
+.role-highlight {
+    font-weight: 500;
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+/* Skills Container for Certs */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.skill-tag {
+    background: var(--bg-secondary);
+    padding: 0.8rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 500;
+    border: 1px solid var(--accent-color);
+    transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.skill-tag:hover {
+    background: var(--accent-color);
+    color: white;
+}

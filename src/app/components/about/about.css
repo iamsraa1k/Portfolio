@@ -1,0 +1,19 @@
+/* About Section */
+.about-content {
+    max-width: 900px;
+    /* margin: 0 auto; Removed auto margin to align left like titles */
+}
+
+.about-text p {
+    font-size: 1.25rem;
+    /* Larger, editorial font size */
+    margin-bottom: 2rem;
+    color: var(--text-secondary);
+    font-weight: 300;
+}
+
+.about-text p:first-child {
+    color: var(--text-primary);
+    /* Highlight the intro */
+    font-weight: 400;
+}

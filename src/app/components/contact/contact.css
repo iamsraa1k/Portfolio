@@ -1,0 +1,50 @@
+/* Contact Section */
+.contact-container {
+    text-align: left;
+    max-width: 800px;
+}
+
+.contact-container p {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+}
+
+.contact-email {
+    display: block;
+    /* Full line */
+    font-family: var(--font-heading);
+    font-size: 4rem;
+    /* Oversized impact */
+    font-weight: 700;
+    margin: 3rem 0;
+    color: var(--text-primary);
+    background: none;
+    -webkit-text-fill-color: initial;
+    transition: color var(--transition-fast);
+    line-height: 1;
+}
+
+.contact-email:hover {
+    color: var(--text-secondary);
+    transform: none;
+    /* No scale, just color shift */
+}
+
+.social-links {
+    margin-top: 4rem;
+}
+
+.social-link {
+    font-weight: 500;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.2rem;
+    transition: border-color var(--transition-fast);
+}
+
+.social-link:hover {
+    border-color: var(--text-primary);
+}

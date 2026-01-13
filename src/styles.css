@@ -1,0 +1,175 @@
+/* Global Styles */
+:root {
+    /* Color Palette - Light Mode (Clean/Minimal) */
+    --bg-primary: #ffffff;
+    --bg-secondary: #f9fafb;
+    /* Very subtle grey */
+    --text-primary: #111827;
+    /* Near black */
+    --text-secondary: #4b5563;
+    --text-accent: #111827;
+    /* Keep accent dark for light mode classiness */
+
+    --accent-color: #111827;
+    /* Minimalist Black Accent */
+    --border-color: #e5e7eb;
+
+    --nav-bg: rgba(255, 255, 255, 0.85);
+
+    --shadow-soft: 0 10px 40px -10px rgba(0, 0, 0, 0.05);
+    --shadow-hover: 0 20px 40px -10px rgba(0, 0, 0, 0.1);
+
+    /* Fonts */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Outfit', sans-serif;
+
+    /* Animations - Custom Cubic Bezier for "Premium" feel */
+    --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+    --transition-fast: 0.3s var(--ease-out-expo);
+    --transition-slow: 0.8s var(--ease-out-expo);
+}
+
+[data-theme="dark"] {
+    /* Color Palette - Dark Luxury */
+    --bg-primary: #0a0a0a;
+    /* Deep Charcoal/Black */
+    --bg-secondary: #121212;
+    /* Slightly Lighter */
+    --text-primary: #ededed;
+    /* Off-white */
+    --text-secondary: #a1a1aa;
+    /* Muted grey */
+    --text-accent: #d4d4d8;
+
+    --accent-color: #ffffff;
+    /* White accent for contrast */
+    --border-color: #27272a;
+
+    --nav-bg: rgba(10, 10, 10, 0.85);
+
+    --shadow-soft: 0 10px 40px -10px rgba(0, 0, 0, 0.5);
+    --shadow-hover: 0 20px 40px -10px rgba(0, 0, 0, 0.7);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    line-height: 1.7;
+    transition: background-color 0.5s ease, color 0.5s ease;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color var(--transition-fast);
+}
+
+ul {
+    list-style: none;
+}
+
+/* Utilities */
+.section-padding {
+    padding: 8rem 2rem;
+    /* More breathing room */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.btn {
+    display: inline-block;
+    padding: 1rem 2rem;
+    border-radius: 4px;
+    /* Slightly squared for classiness */
+    font-weight: 500;
+    font-size: 0.95rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    transition: all var(--transition-fast);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.btn.primary {
+    background: var(--text-primary);
+    color: var(--bg-primary);
+    border: 1px solid var(--text-primary);
+}
+
+.btn.primary:hover {
+    background: transparent;
+    color: var(--text-primary);
+}
+
+.btn.secondary {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+}
+
+.btn.secondary:hover {
+    border-color: var(--text-primary);
+    background: var(--bg-secondary);
+}
+
+/* Section Titles - Minimalist */
+.section-title {
+    font-size: 3rem;
+    margin-bottom: 5rem;
+    text-align: left;
+    /* Align Left for modern feel */
+    position: relative;
+    padding-left: 0;
+}
+
+.subsection-title {
+    font-size: 2rem;
+    margin: 4rem 0 2rem;
+    text-align: left;
+}
+
+/* Animations */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-up {
+    animation: fadeUp 1s var(--ease-out-expo) forwards;
+}
