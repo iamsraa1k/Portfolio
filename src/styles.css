@@ -20,8 +20,8 @@
     --shadow-hover: 0 20px 40px -10px rgba(0, 0, 0, 0.1);
 
     /* Fonts */
-    --font-heading: 'Playfair Display', serif;
-    --font-body: 'Outfit', sans-serif;
+    --font-heading: 'Inter', sans-serif;
+    --font-body: 'Inter', sans-serif;
 
     /* Animations - Custom Cubic Bezier for "Premium" feel */
     --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);

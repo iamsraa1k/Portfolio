@@ -1,5 +1,6 @@
 import { Component, signal } from '@angular/core';
 import { HeaderComponent } from './components/header/header';
+import { ThreeBackgroundComponent } from './components/three-background/three-background';
 import { HeroComponent } from './components/hero/hero';
 import { AboutComponent } from './components/about/about';
 import { ExperienceComponent } from './components/experience/experience';
@@ -12,6 +13,7 @@ import { FooterComponent } from './components/footer/footer';
 @Component({
   selector: 'app-root',
   imports: [
+    ThreeBackgroundComponent,
     HeaderComponent,
     HeroComponent,
     AboutComponent,
